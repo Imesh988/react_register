@@ -1,0 +1,116 @@
+/* Navbar main */
+.navbar {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Container */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.nav-log {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+}
+
+.nav-log:hover {
+    opacity: 0.9;
+}
+
+/* Right menu */
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+/* Auth & User sections */
+.nav-auth,
+.nav-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Links */
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-1px);
+}
+
+/* Sign Up highlight */
+.nav-register {
+    background: #ffffff;
+    color: #667eea;
+    font-weight: 600;
+}
+
+.nav-register:hover {
+    background: #f1f1f1;
+}
+
+/* Username */
+.nav-username {
+    color: #fff;
+    font-size: 14px;
+    opacity: 0.95;
+    margin-right: 5px;
+}
+
+/* Logout button */
+.nav-logout {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    color: #fff;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-logout:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-auth,
+    .nav-user {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-username {
+        width: 100%;
+        text-align: center;
+    }
+}
